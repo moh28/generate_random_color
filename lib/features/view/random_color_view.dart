@@ -29,7 +29,6 @@ class _RandomColorViewState extends State<RandomColorView> {
       valueListenable: controller.colorsNotifier,
       builder: (context, colors, _) {
         final (first, second) = colors;
-
         return GestureDetector(
           onTap: controller.generateTwoDifferentColors,
           child: Scaffold(

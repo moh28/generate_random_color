@@ -12,7 +12,7 @@ class GenerateRandomColor extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Random Color Generator',
+      title: 'Generate Random Color',
       home: const RandomColorView(),
     );
   }
