@@ -23,13 +23,7 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.32.4'
-
-      - name: Install FVM
-        run: dart pub global activate fvm
-
-      - name: Install Flutter via FVM
-        run: fvm install
+          flutter-version: '3.35.4'
 
       - name: Cache Dependencies
         uses: actions/cache@v3
@@ -42,7 +36,7 @@ jobs:
             ${{ runner.os }}-pub-
 
       - name: Install Dependencies
-        run: fvm flutter pub get
+        run: flutter pub get
 
       - name: Run Tests
-        run: fvm flutter test
+        run: flutter test

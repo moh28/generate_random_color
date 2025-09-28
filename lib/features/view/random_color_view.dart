@@ -34,7 +34,10 @@ class _RandomColorViewState extends State<RandomColorView> {
           child: Scaffold(
             backgroundColor: first,
             body: Center(
-              child: Text('Hello there', style: TextStyle(color: second)),
+              child: Text(
+                'Hello there',
+                style: TextStyle(color: second, fontSize: 40),
+              ),
             ),
           ),
         );
